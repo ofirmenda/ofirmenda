@@ -21,10 +21,7 @@
 
 <h2><img src="flower.png" width="26" align="center" alt=""/> About Me</h2>
 
-I'm a Computer Science graduate.  
-I enjoy building projects that help me understand how things work and create real value.    
-
-Currently looking for a **Software Engineering position**.
+I'm a backend software engineer and Computer Science graduate, interested in agentic development, AI agents, and building tools that automate real-world workflows.
 
 ---
 
